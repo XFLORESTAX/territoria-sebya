@@ -110,7 +110,7 @@ form .consent{display:flex;gap:9px;align-items:flex-start;font-weight:500}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 
-.about-university{margin-block:0 clamp(32px,6vw,76px)}
+.about-university{margin-block:clamp(28px,5vw,64px) 0}
 .about-university-stage{
  isolation:isolate;
  display:grid;
@@ -142,6 +142,7 @@ form .consent{display:flex;gap:9px;align-items:flex-start;font-weight:500}
 .about-university figcaption{margin-top:8px;color:var(--muted);font-size:.875rem}
 .about-diploma{display:grid;gap:10px;margin-top:24px}
 .about-diploma img,.about-documents img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+.about-attachments{margin-top:50px}
 .about-documents,.about-gallery{display:grid;gap:clamp(14px,2.5vw,28px)}
 .about-documents{grid-template-columns:repeat(3,minmax(0,1fr))}
 .about-documents figure{margin:0}

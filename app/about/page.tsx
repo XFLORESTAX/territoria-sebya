@@ -16,6 +16,13 @@ const documents = [
 export default function Page(){
  return <>
   <About full/>
+  <figure className="wrap about-university">
+   <div className="about-university-stage">
+    <Image className="about-mgu-mark" src="/images/about-mgu-mark.png" alt="Эмблема МГУ" width={146} height={219}/>
+    <Photo name="msu-graduation" alt="Женщина в академической мантии с дипломом у таблички факультета психологии МГУ"/>
+   </div>
+   <figcaption>Художественная обработка фотографии</figcaption>
+  </figure>
   <section>
    <div className="wrap legal">
     <Heading title="Образование"/>
@@ -29,16 +36,7 @@ export default function Page(){
      <span className="textlink">Открыть диплом МГУ (PDF)</span>
     </a>
    </div>
-  </section>
-  <figure className="wrap about-university">
-   <div className="about-university-stage">
-    <Image className="about-mgu-mark" src="/images/about-mgu-mark.png" alt="Эмблема МГУ" width={146} height={219}/>
-    <Photo name="msu-graduation" alt="Женщина в академической мантии с дипломом у таблички факультета психологии МГУ"/>
-   </div>
-   <figcaption>Художественная обработка фотографии</figcaption>
-  </figure>
-  <section className="soft">
-   <div className="wrap">
+   <div className="wrap about-attachments">
     <Heading title="Документы к диплому"/>
     <div className="about-documents">{documents.map(({id,page,title})=><figure key={id+page}>
      <a href={'/documents/'+id+'.pdf'+(page>1?'#page='+page:'')} aria-label={title+' (PDF)'}>
@@ -48,7 +46,7 @@ export default function Page(){
     </figure>)}</div>
    </div>
   </section>
-  <section>
+  <section className="soft">
    <div className="wrap">
     <Heading title="Фотографии"/>
     <div className="about-gallery">
