@@ -2,7 +2,7 @@ node_modules/
 .next/
 out/
 dist/
-materials/
+/materials/
 *.tsbuildinfo
 .env*
 !.env.example
