@@ -110,7 +110,22 @@ form .consent{display:flex;gap:9px;align-items:flex-start;font-weight:500}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 
-.about-university{max-width:570px;margin-block:clamp(28px,5vw,64px) 0}
+.about-university{margin-block:clamp(28px,5vw,64px) 0}
+.about-university-stage{
+ display:grid;
+ place-items:center;
+ padding:clamp(18px,3vw,36px);
+ border-radius:12px;
+ background:#f4e6cc url('/images/msu-pencil.webp') no-repeat left center / cover;
+}
+.about-university-stage .photo{width:min(100%,310px);box-shadow:0 12px 30px #4b352737}
+@media(max-width:600px){
+ .about-university-stage{
+  padding-top:clamp(110px,30vw,190px);
+  background-position:left top;
+  background-size:190% auto;
+ }
+}
 .about-university .photo{aspect-ratio:962/1635;border-radius:12px}
 .about-university .photo img{object-position:center}
 .about-university figcaption{margin-top:8px;color:var(--muted);font-size:.875rem}
