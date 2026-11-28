@@ -34,15 +34,6 @@ export default function Page(){
     <p>Дополнительное обучение на факультете — 156 часов по сертификату к диплому. В него вошли вводные курсы по отдельным подходам и разбор случаев из психологической практики.</p>
    </div>
   </section>
-  <section className="soft">
-   <div className="wrap">
-    <Heading title="Фотографии"/>
-    <div className="about-gallery">
-     <Photo name="about-standing" alt="Художественный портрет в светлом костюме у окна"/>
-     <Photo name="about-study" alt="Художественный портрет в оливковом жакете у книжного шкафа"/>
-    </div>
-   </div>
-  </section>
   <section>
    <div className="wrap">
     <Heading title="Диплом и документы МГУ"/>
