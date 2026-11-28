@@ -108,3 +108,10 @@ form .consent{display:flex;gap:9px;align-items:flex-start;font-weight:500}
 @media(max-width:760px){.wrap{width:calc(100% - 40px)}.head{min-height:67px}.hero{grid-template-columns:1fr}.hero-photo{grid-row:1;aspect-ratio:6/5}.hero-photo img{object-position:center 30%}.hero-copy{padding:37px 20px 45px}.hero-copy>p:nth-of-type(2){margin-top:15px;font-size:1rem}.cards,.topics ul,.themes,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.split,.faq{grid-template-columns:1fr;gap:25px}.split>.photo{aspect-ratio:5/4}.foot{padding-block:25px;flex-wrap:wrap}.foot nav{flex-wrap:wrap}}
 @media(max-width:490px){.cards,.cards.four,.fields{grid-template-columns:1fr}.brand{gap:7px;font-size:1.02rem}.brand small{font-size:.62rem}.mark{font-size:1.5rem}.head{gap:9px}.mobile summary{padding:7px 9px}.hero .eyebrow{font-size:.7rem}.cardbody{padding:20px}.themes li,.topics li{padding:10px}.foot nav{gap:15px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+
+.about-university{margin-block:clamp(28px,5vw,64px) 0}
+.about-university .photo{aspect-ratio:3;border-radius:12px}
+.about-university .photo img{object-position:center}
+.about-university figcaption{margin-top:8px;color:var(--muted);font-size:.875rem}
+@media(max-width:680px){.about-university .photo{aspect-ratio:1.36}}
