@@ -129,3 +129,20 @@ form .consent{display:flex;gap:9px;align-items:flex-start;font-weight:500}
 .about-university .photo{aspect-ratio:962/1635;border-radius:12px}
 .about-university .photo img{object-position:center}
 .about-university figcaption{margin-top:8px;color:var(--muted);font-size:.875rem}
+
+.about-university-stage{position:relative}
+.about-mgu-mark{position:absolute;left:clamp(18px,9vw,140px);width:clamp(56px,10vw,118px);height:auto}
+.about-diploma{display:grid;gap:10px;margin-top:24px}
+.about-diploma img,.about-documents img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+.about-attachments{margin-top:50px}
+.about-documents,.about-gallery{display:grid;gap:clamp(14px,2.5vw,28px)}
+.about-documents{grid-template-columns:repeat(3,minmax(0,1fr))}
+.about-documents figure{margin:0}
+.about-documents figcaption{margin-top:8px;color:var(--muted);font-size:.875rem}
+.about-gallery{grid-template-columns:repeat(2,minmax(0,1fr));max-width:800px}
+.about-gallery .photo{border-radius:12px;aspect-ratio:3/4}
+.about-gallery .photo img{object-position:center top}
+@media(max-width:680px){
+ .about-mgu-mark{left:auto;top:15px;right:18px}
+ .about-documents{grid-template-columns:1fr}
+}
