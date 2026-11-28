@@ -1,0 +1,8 @@
+.git
+.openai
+.next
+out
+dist
+node_modules
+materials
+.env*
