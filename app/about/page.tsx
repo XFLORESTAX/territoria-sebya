@@ -10,8 +10,8 @@ export default function Page(){
  return <>
   <About full/>
   <figure className="wrap about-university">
-   <Photo name="msu-graduation" alt="Женщина в академической мантии с дипломом на фоне карандашного рисунка главного здания МГУ"/>
-   <figcaption>Художественная композиция</figcaption>
+   <Photo name="msu-graduation" alt="Женщина в академической мантии с дипломом у таблички факультета психологии МГУ"/>
+   <figcaption>Художественная обработка фотографии</figcaption>
   </figure>
   <section>
    <div className="wrap legal">

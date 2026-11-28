@@ -110,8 +110,7 @@ form .consent{display:flex;gap:9px;align-items:flex-start;font-weight:500}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 
-.about-university{margin-block:clamp(28px,5vw,64px) 0}
-.about-university .photo{aspect-ratio:3;border-radius:12px}
+.about-university{max-width:570px;margin-block:clamp(28px,5vw,64px) 0}
+.about-university .photo{aspect-ratio:962/1635;border-radius:12px}
 .about-university .photo img{object-position:center}
 .about-university figcaption{margin-top:8px;color:var(--muted);font-size:.875rem}
-@media(max-width:680px){.about-university .photo{aspect-ratio:1.36}}
