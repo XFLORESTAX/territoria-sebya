@@ -71,6 +71,9 @@ nav a:hover,.textlink:hover{text-decoration:underline;text-underline-offset:5px}
 .splitcopy .price{margin-top:23px}
 .forest,footer{background:var(--forest);color:var(--milk)}
 .forest .photo{aspect-ratio:1.25}
+.club-actions{display:flex;align-items:center;flex-wrap:wrap;gap:16px;margin-top:28px}
+.club-actions .button{margin-top:0}
+.club-checkout-note{font-size:.875rem}
 .serifline{font:600 2rem/1.15 var(--serif)}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:0;gap:22px;list-style:none}
 .steps li{padding-top:17px;border-top:2px solid var(--gold)}
